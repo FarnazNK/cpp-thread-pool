@@ -1,0 +1,7 @@
+﻿demo
+demo.exe
+*.o
+*.obj
+build/
+.vscode/
+.idea/
